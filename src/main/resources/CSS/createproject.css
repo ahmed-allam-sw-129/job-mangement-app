@@ -1,0 +1,53 @@
+/*.root {*/
+/*    -fx-font-family: "Segoe UI", sans-serif;*/
+/*}*/
+
+/*.text-field, .text-area, .date-picker {*/
+/*    -fx-border-radius: 5;*/
+/*    -fx-background-radius: 5;*/
+/*    -fx-border-color: #BDC3C7;*/
+/*    -fx-padding: 5;*/
+/*}*/
+
+/*.button {*/
+/*    -fx-background-radius: 8;*/
+/*    -fx-font-weight: bold;*/
+/*    -fx-cursor: hand;*/
+/*}*/
+
+/*#saveProjectBtn {*/
+/*    -fx-background-color: #1ABC9C;*/
+/*    -fx-text-fill: white;*/
+/*}*/
+
+/*#cancelBtn {*/
+/*    -fx-background-color: #E74C3C;*/
+/*    -fx-text-fill: white;*/
+/*}*/
+.root {
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+.text-field, .text-area, .date-picker {
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-border-color: #BDC3C7;
+    -fx-padding: 5;
+}
+
+.button {
+    -fx-background-radius: 8;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-padding: 6 12 6 12;
+}
+
+#saveProjectBtn {
+    -fx-background-color: #1ABC9C;
+    -fx-text-fill: white;
+}
+
+#cancelBtn {
+    -fx-background-color: #E74C3C;
+    -fx-text-fill: white;
+}

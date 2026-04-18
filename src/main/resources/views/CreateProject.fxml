@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15" prefWidth="500" prefHeight="400"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.project_pl2.controllers.CreateProjectController"
+      stylesheets="@../CSS/createproject.css">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Create New Project"
+           style="-fx-font-size: 22px; -fx-font-weight: bold;" />
+
+
+    <VBox spacing="5">
+        <Label text="Project Name:" />
+        <TextField fx:id="projectNameField" promptText="Enter project name"/>
+    </VBox>
+
+
+    <VBox spacing="5">
+        <Label text="Description:" />
+        <TextArea fx:id="projectDescriptionField" prefRowCount="4"
+                  promptText="Enter project description"/>
+    </VBox>
+
+
+    <VBox spacing="5">
+        <Label text="Deadline:" />
+        <DatePicker fx:id="projectDeadlineField"/>
+    </VBox>
+
+
+    <HBox spacing="20">
+        <Button text="Save Project" fx:id="createBtn"
+                onAction="#createProject"
+                style="-fx-font-size: 14px; -fx-font-weight: bold;"/>
+
+        <Button text="Cancel" fx:id="cancelBtn"
+                onAction="#cancel"
+                style="-fx-font-size: 14px;"/>
+    </HBox>
+
+</VBox>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.project_pl2.controllers.TeamDashboardController"
+            prefWidth="800" prefHeight="600"
+>
+
+    <top>
+        <VBox spacing="8" style="-fx-padding: 20; -fx-background-color: #f4f4f4; -fx-border-color: #ddd; -fx-border-width: 0 0 1 0;">
+            <HBox alignment="CENTER_LEFT" spacing="10">
+                <Label text="My Tasks" style="-fx-font-size: 24px; -fx-font-weight: bold;" HBox.hgrow="ALWAYS"/>
+                <Button text="Logout" fx:id="logoutBtn" style="-fx-background-color: #dc3545; -fx-text-fill: white; -fx-cursor: hand;"/>
+            </HBox>
+            <Label text="View and manage your assigned tasks" style="-fx-text-fill: #6c757d;"/>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox spacing="20" style="-fx-padding: 20;">
+
+            <HBox spacing="10" style="-fx-padding: 10 0;">
+                <Button text="All" onAction="#showAll" style="-fx-background-color: #007bff; -fx-text-fill: white; -fx-cursor: hand;"/>
+                <Button text="To Do" onAction="#showTodo" style="-fx-background-color: white; -fx-border-color: #007bff; -fx-border-radius: 5; -fx-cursor: hand;"/>
+                <Button text="In Progress" onAction="#showInProgress" style="-fx-background-color: white; -fx-border-color: #007bff; -fx-border-radius: 5; -fx-cursor: hand;"/>
+                <Button text="Done" onAction="#showDone" style="-fx-background-color: white; -fx-border-color: #007bff; -fx-border-radius: 5; -fx-cursor: hand;"/>
+            </HBox>
+
+            <ListView fx:id="tasksList" VBox.vgrow="ALWAYS" style="-fx-background-color: white; -fx-border-color: #ddd; -fx-border-radius: 5;"/>
+
+            <HBox spacing="12" alignment="CENTER">
+                <Label text="Mark selected task as: " style="-fx-font-weight: bold;"/>
+                <Button text="To Do" onAction="#markTodo" style="-fx-background-color: #6c757d; -fx-text-fill: white; -fx-cursor: hand;"/>
+                <Button text="In Progress" onAction="#markInProgress" style="-fx-background-color: #007bff; -fx-text-fill: white; -fx-cursor: hand;"/>
+                <Button text="Done" onAction="#markDone" style="-fx-background-color: #28a745; -fx-text-fill: white; -fx-cursor: hand;"/>
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>

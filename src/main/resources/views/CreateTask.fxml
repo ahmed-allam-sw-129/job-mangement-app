@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15" prefWidth="500" prefHeight="550"
+      xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.project_pl2.controllers.CreateTaskController">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Create New Task"
+           style="-fx-font-size: 22px; -fx-font-weight: bold;" />
+
+    <VBox spacing="5">
+        <Label text="Project:" />
+        <ComboBox fx:id="projectCombo" promptText="Select project" maxWidth="Infinity"/>
+    </VBox>
+
+    <VBox spacing="5">
+        <Label text="Task Title:" />
+        <TextField fx:id="taskTitleField" promptText="Enter task title"/>
+    </VBox>
+
+    <VBox spacing="5">
+        <Label text="Description:" />
+        <TextArea fx:id="taskDescriptionField" prefRowCount="4"
+                  promptText="Enter task description"/>
+    </VBox>
+
+    <HBox spacing="15" VBox.vgrow="NEVER">
+        <VBox spacing="5" HBox.hgrow="ALWAYS">
+            <Label text="Status:" />
+            <ComboBox fx:id="taskStatusCombo" maxWidth="Infinity"/>
+        </VBox>
+
+        <VBox spacing="5" HBox.hgrow="ALWAYS">
+            <Label text="Priority:" />
+            <ComboBox fx:id="priorityCombo" maxWidth="Infinity"/>
+        </VBox>
+    </HBox>
+
+    <HBox spacing="15" VBox.vgrow="NEVER">
+        <VBox spacing="5" HBox.hgrow="ALWAYS">
+            <Label text="Assigned To:" />
+            <ComboBox fx:id="assignedToCombo" promptText="Select team member" maxWidth="Infinity"/>
+        </VBox>
+
+        <VBox spacing="5" HBox.hgrow="ALWAYS">
+            <Label text="Deadline:" />
+            <DatePicker fx:id="deadlinePicker" promptText="Select date" maxWidth="Infinity"/>
+        </VBox>
+    </HBox>
+
+
+    <HBox spacing="20">
+        <Button text="Create Task" fx:id="createTaskBtn"
+                style="-fx-font-size: 14px; -fx-font-weight: bold;"/>
+        <Button text="Cancel" fx:id="cancelBtn"
+                style="-fx-font-size: 14px;"/>
+    </HBox>
+
+</VBox>

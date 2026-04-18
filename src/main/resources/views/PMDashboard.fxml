@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.project_pl2.controllers.PMDashboardController"
+            stylesheets="@../CSS/dashboard.css"
+            prefWidth="950"
+            prefHeight="600">
+
+
+    <top>
+        <HBox spacing="20"
+              style="-fx-background-color: #34495E;">
+            <padding>
+                <Insets top="15" right="15" bottom="15" left="15"/>
+            </padding>
+
+            <Label text="Project Manager Dashboard"
+                   style="-fx-text-fill: white;
+                          -fx-font-size: 22px;
+                          -fx-font-weight: bold;"/>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Button fx:id="logoutBtn"
+                    text="Logout"
+                    onAction="#logout"
+                    />
+        </HBox>
+    </top>
+
+
+    <center>
+        <VBox spacing="20"
+              alignment="TOP_CENTER">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+
+
+            <HBox spacing="20">
+                <Button fx:id="createProjectBtn"
+                        text="➕ Create Project"
+                        onAction="#openCreateProject"/>
+
+                <Button fx:id="createTaskBtn"
+                        text="📝 Create Task"
+                        onAction="#openCreateTask"/>
+            </HBox>
+
+
+            <ScrollPane fitToWidth="true"
+                        style="-fx-background-color: #ECF0F1;">
+                <VBox fx:id="projectsContainer"
+                      spacing="15">
+                    <padding>
+                        <Insets top="15" right="15" bottom="15" left="15"/>
+                    </padding>
+                </VBox>
+            </ScrollPane>
+
+        </VBox>
+    </center>
+
+</BorderPane>
